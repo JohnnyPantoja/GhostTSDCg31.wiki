@@ -1,6 +1,6 @@
 En la siguiente tabla se podrá detallar los 40 escenarios realizados con sus respectivos Screenshot's, en la tabla se podrá detallar que se encuentran los 20 escenarios ejecutados para Playwriht y los 20 ejecutados en Kraken
 
-ID | Escenario | Funcionalidad | Playwriht | kraken 
+ID | Escenario | Funcionalidad | Playwriht | Resemble 
 |--------|--------|--------|--------|--------|
 E01 | Login -> Ir a 'Pages' -> Crear una nueva página -> Agregar titulo a la página   | F01  |  ✓  |
 E02 | Login -> Ir a 'Pages' -> Crear una nueva página -> Agregar titulo a la página -> Agregar Texto a la página  | F01  |  ✓  |
