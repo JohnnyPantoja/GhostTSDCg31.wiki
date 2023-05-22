@@ -11,4 +11,4 @@ E06 | Login -> Ir a 'Pages' -> Editar una nueva página -> Agregar título a la 
 E07 | Login -> Ir a 'Pages' -> Editar una nueva página -> Agregar título a la página -> Agregar Texto a la página | F02  |  ✓  |
 E08 | Login -> Ir a 'Pages' -> Editar una nueva página -> Agregar título a la página -> Agregar Texto a la página | F02  |  ✓  |
 E09 | Login -> Ir a 'Post' -> Crear post -> Agregar título al post -> Agregar Texto al post -> Publicar | F03  |  ✓  |
-E10 | Login -> Ir a 'Post' -> Crear post -> ir ATRAAS -> ir a 'Pages' -> ir a 'Post' -> Crear post -> Agregar título al post -> Agregar Texto a la página  
+E10 | Login -> Ir a 'Post' -> Crear post -> ir ATRAAS -> ir a 'Pages' -> ir a 'Post' -> Crear post -> Agregar título al post -> Agregar Texto a la página | F03  |  ✓  |
